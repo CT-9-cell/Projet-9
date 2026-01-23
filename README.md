@@ -1,24 +1,18 @@
-# Projet 10 : Détectez des faux billets avec Python
+# Projet 9 : Produisez une étude de marché avec Python
 
 ## &#128203; Scénario
-En tant que consultant *Data Analyst* nous effectuons une prestation en régie au sein de l’**Organisation nationale de lutte contre le faux-monnayage (ONCFM)**. Cette institution a pour objectif de mettre en place des méthodes d’identification des contrefaçons des billets en euros.
+Nous sommes en poste chez **La poule qui chante**, une entreprise française d’agroalimentaire qui souhaite se développer à l'international. Cependant, la liste des pays potentiels dans lesquels s'implanter est longue. Pour cela, nous allons réaliser une analyse des groupements de pays que l'on pourra cibler grâce à différentes méthodes de *clustering*, puis nous approfondirons l'étude de marché.
 
 ## &#127919; Objectifs
-* Préparer et analyser les données comprenant les caractéristiques dimensionnelles des billets en fonction de leur authenticité.
-* Explorer différentes solutions pour la mise en place de l'algorithme et retenir le modèle le plus adapté.
-* Tester notre algorithme sur de nouvelles données.
+* Préparer, nettoyer et réaliser une analyse exploratoire dans un *notebook* **Juypter** :<br>
+Les données utilisées sont issues des [statistiques de la *Food and Agriculture Organization of the United Nations (FAO)*](https://www.fao.org/faostat/fr/#home). Elles nous permettront de définir les critères de l'analyse. Ces critères, seront appelés **indicateurs** dans la suite de l'étude.
+* Réaliser le *clustering* des pays grâce à la classification ascendante hiérarchique (CAH) et à la méthode des k-means puis réaliser une analyse en composantes principales (ACP) dans un second *notebook*.
 
 ## &#128295; Outils utilisés
 * **Pandas**, **Matplotlib** et **Seaborn** : préparation et analyse descriptive des données.
-* **SciPy**, **scikit-learn** et **statsmodels**  : mise en place de l'algorithme.
-* **Joblib** et **Pathlib** : pour l'exportation de l'algorithme.
+* **SciPy** et **scikit-learn**  : *clusterings*.
 
 ## &#127891; Compétences acquises
-* Réaliser une régression linéaire.
-* Opérer des classifications automatiques pour partitionner les données.
-* Réaliser une analyse prédictive.
-* Réaliser une régression logistique.
-* Réaliser une classification kNN et k-means.
-* Réaliser un arbre de décision et une forêt aléatoire.
-* Valider un modèle avec la validation croisée.
+* Effectuer un clustering simple.
+* Explorer des données pour synthétiser des variables.
 
